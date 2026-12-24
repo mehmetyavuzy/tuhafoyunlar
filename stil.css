@@ -35,6 +35,8 @@ h1{font-size:clamp(1.9rem,6vw,3rem);text-align:center}
 .testci{margin-top:40px;background:var(--lac);color:#fff;border-radius:26px;padding:26px}
 .testci h2{font-size:1.7rem;margin-bottom:8px}
 .testci .maddeler{margin:14px 0 18px}
+.testci h3{margin:22px 0 0}
+.testci .maddeler a{color:var(--sari)}
 footer{text-align:center;padding:26px;background:var(--lac);color:#fff}
 footer a{color:var(--sari);margin:0 8px}
 html[lang=tr] [data-en],html[lang=en] [data-tr]{display:none!important}
