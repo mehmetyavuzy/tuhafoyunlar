@@ -23,3 +23,7 @@ footer{text-align:center;padding:26px;background:var(--lac);color:var(--krem);ma
 footer a{color:var(--sari)}
 html[lang=tr] [data-en],html[lang=en] [data-tr]{display:none!important}
 @media(max-width:640px){.kareler{grid-template-columns:repeat(2,1fr)}.kartlar{grid-template-columns:repeat(2,1fr)}}
+
+.testci{background:#fff;border-radius:22px;padding:4px 22px 24px;margin-bottom:44px}
+.testci h2{margin-top:18px}
+header .testlink{font-size:.95rem;margin-left:auto;margin-right:14px;color:var(--sari)}
